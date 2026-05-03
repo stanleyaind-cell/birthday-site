@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Flower 🌸</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      height: 100vh;
+      color: white;
+      text-align: center;
+      position: relative;
+
+      /* YOUR BACKGROUND IMAGE */
+      background: url("bg-design.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    /* SOFT OVERLAY */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(255, 255, 255, 0.25);
+      z-index: -1;
+    }
+
+    /* CENTER FLOWER */
+    .flower {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+    }
+
+    .flower img {
+      width: 260px;
+    }
+
+    .flower-text {
+      margin-top: 10px;
+      font-size: 22px;
+      font-weight: bold;
+      color: #ff4b5c;
+    }
+
+    /* MESSAGE BOXES */
+    .msg {
+      position: absolute;
+      background: white;
+      color: #333;
+      padding: 8px 12px;
+      border-radius: 10px;
+      font-size: 14px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .m1 { top: 20%; left: 10%; }
+    .m2 { top: 40%; left: 5%; }
+    .m3 { bottom: 20%; left: 10%; }
+
+    .m4 { top: 20%; right: 10%; }
+    .m5 { top: 40%; right: 5%; }
+    .m6 { bottom: 20%; right: 10%; }
+
+    /* BUTTON */
+    .btn {
+      position: absolute;
+      bottom: 30px;
+      width: 100%;
+      text-align: center;
+    }
+
+    button {
+      padding: 10px 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: white;
+      color: #ff4b5c;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ff4b5c;
+      color: white;
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      .flower img {
+        width: 200px;
+      }
+
+      .msg {
+        font-size: 12px;
+        padding: 6px 10px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+<!-- FLOWER -->
+<div class="flower">
+  <img src="a56cf77e-6136-455e-b5a9-56c23f2cba02_removalai_preview.png">
+  <div class="flower-text">Roses<br><small>For you 🌹</small></div>
+</div>
+
+<!-- MESSAGES -->
+<div class="msg m1">You are kind in ways that truly matter 💖</div>
+<div class="msg m2">btw you are my best NIGGA 💯</div>
+<div class="msg m3">You are thoughtful and caring 🌸</div>
+
+<div class="msg m4">You can achieve your goals ✨</div>
+<div class="msg m5">You are unique and special 💫</div>
+<div class="msg m6">You are growing into your best self 🌱</div>
+
+<!-- BUTTON -->
+<div class="btn">
+  <button onclick="goBack()">Click Here</button>
+</div>
+
+<script>
+function goBack() {
+  window.location.href = "page3.html";
+}
+</script>
+
+</body>
+</html>

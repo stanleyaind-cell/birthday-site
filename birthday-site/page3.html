@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Final Surprise 💖</title>
+
+  <!-- Mobile Responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Parisienne Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      text-align: center;
+      background: linear-gradient(to right, #ff4b5c, #ff758c);
+      color: white;
+      height: 100vh;
+    }
+
+    h1 {
+      font-family: 'Parisienne', cursive;
+      font-size: 65px;
+      margin-top: 80px;
+      text-shadow: 0 0 10px rgba(255,255,255,0.8);
+    }
+
+    .items {
+      display: flex;
+      justify-content: center;
+      gap: 70px;
+      margin-top: 60px;
+      flex-wrap: wrap;
+    }
+
+    .item {
+      text-align: center;
+    }
+
+    .item img {
+      width: 150px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .item img:hover {
+      transform: scale(1.1);
+    }
+
+    .label {
+      margin-top: 15px;
+      font-size: 20px;
+      font-weight: bold;
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      h1 {
+        font-size: 45px;
+      }
+
+      .items {
+        gap: 40px;
+      }
+
+      .item img {
+        width: 120px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<h1>💖 These are for you moti 💖</h1>
+
+<div class="items">
+
+  <!-- NOTE -->
+  <div class="item">
+    <a href="note.html">
+      <img src="e15f3cd9-6681-4f88-8c85-cce2c947ce8a_removalai_preview.png" alt="Note">
+    </a>
+    <div class="label">Note</div>
+  </div>
+
+  <!-- FLOWER -->
+  <div class="item">
+    <a href="flower.html">
+      <img src="7dfeb955-9019-4cd8-9f4f-42ac7c54396c_removalai_preview.png" alt="Flower">
+    </a>
+    <div class="label">Flower</div>
+  </div>
+
+  <!-- CAKE (FIXED) -->
+  <div class="item">
+    <a href="cake.html">
+      <img src="f91ff92a-fd94-4ccc-b952-ee1d60a278f7_removalai_preview.png" alt="Cake">
+    </a>
+    <div class="label">Cake</div>
+  </div>
+
+</div>
+
+</body>
+</html>

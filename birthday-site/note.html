@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Message 💌</title>
+
+  <!-- Parisienne Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: #333;
+
+      /* YOUR IMAGE BACKGROUND */
+      background: url("bg-design.jpg");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+
+    /* SOFT OVERLAY FOR READABILITY */
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(255, 255, 255, 0.3);
+      z-index: -1;
+    }
+
+    /* TITLE */
+    .title {
+      position: fixed;
+      top: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-family: 'Parisienne', cursive;
+      font-size: 50px;
+      color: white;
+      text-shadow: 0 0 10px rgba(255,255,255,0.8);
+      z-index: 10;
+    }
+
+    /* MAIN CONTAINER */
+    .container {
+      display: flex;
+      align-items: center;
+      gap: 40px;
+    }
+
+    /* NOTE CARD */
+    .note {
+      background: #fff;
+      padding: 30px;
+      width: 320px;
+      border-radius: 10px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      transform: rotate(-3deg);
+      font-size: 15px;
+      line-height: 1.6;
+      text-align: left;
+    }
+
+    /* SIDE PHOTOS */
+    .photos {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    .photos img {
+      width: 120px;
+      border-radius: 10px;
+    }
+
+    /* BUTTON */
+    button {
+      margin-top: 20px;
+      padding: 10px 20px;
+      font-size: 18px;
+      border: none;
+      border-radius: 10px;
+      cursor: pointer;
+      background: white;
+      color: #ff4b5c;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background: #ff4b5c;
+      color: white;
+    }
+
+    /* BACK BUTTON POSITION */
+    .back {
+      position: fixed;
+      bottom: 30px;
+      width: 100%;
+      text-align: center;
+    }
+
+    /* MOBILE */
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+      }
+
+      .note {
+        width: 90%;
+      }
+
+      .photos img {
+        width: 100px;
+      }
+
+      .title {
+        font-size: 35px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="title">💖 Moti for you 💖</div>
+
+<div class="container">
+
+  <!-- NOTE -->
+  <div class="note">
+    <b>Happy Birthday, moti! 💖</b><br><br>
+
+    Wishing you a day filled with laughter, good vibes, and all the little things that make you truly happy.  
+    You deserve to feel appreciated and celebrated—not just today, but every single day.  
+    May this year bring you exciting opportunities, fun adventures, and memories you’ll always look back on with a smile.<br><br>
+
+    As you start another chapter, I hope you keep growing into the person you want to be while staying true to yourself.  
+    Keep chasing your dreams, making amazing memories, and surrounding yourself with people who bring out the best in you.
+  </div>
+
+  <!-- SIDE PHOTOS -->
+  <div class="photos">
+    <img src="photo1.jpg">
+    <img src="photo2.jpg">
+    <img src="photo3.jpg">
+  </div>
+
+</div>
+
+<!-- BACK BUTTON -->
+<div class="back">
+  <button onclick="goBack()">Click Here</button>
+</div>
+
+<script>
+function goBack() {
+  window.location.href = "page3.html";
+}
+</script>
+
+</body>
+</html>
